@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake store</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body class="bg-[#fafaf5] overflow-x-hidden scroll-smooth">
+    <div id="page-welcome"
+        class="relative flex flex-col justify-center items-center w-screen h-screen bg-[url('https://images.unsplash.com/photo-1556741533-6e6a62bd8b49?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDF8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D')] bg-center bg-fixed bg-cover">
+
+        <!-- Dark Overlay -->
+        <div class="absolute inset-0 bg-black/50"></div>
+
+        <!-- Content -->
+        <div class="relative z-10 text-center">
+            <h1 class="text-white text-4xl md:text-6xl font-bold drop-shadow-lg mb-8">Welcome to my store</h1>
+            <a href="#products-card"
+                class="mx-2 inline-block px-6 py-3 text-white border border-white rounded-full hover:bg-white hover:text-black transition duration-300">
+                Explore More ↓
+            </a>
+            <a href="#avgChart"
+                class="mx-2 inline-block px-6 py-3 text-white border border-white rounded-full hover:bg-white hover:text-black transition duration-300">
+                View chart ↓
+            </a>
+        </div>
+    </div>
+
+    <div id="products-card"
+        class="pt-16 mx-auto container grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 justify-items-center items-center gap-4">
+    </div>
+    <div class="max-w-2xl mx-auto p-10">
+        <canvas id="avgChart" width="400" height="200"></canvas>
+    </div>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/lodash@4.17.21/lodash.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="app.js"></script>
+
+</html>
